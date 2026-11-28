@@ -19,7 +19,7 @@ REQUIRED_COLUMNS = {
 
 st.set_page_config(
     page_title="Student Academic Performance",
-    page_icon="📘",
+    page_icon="dashboard_icon.svg",
     layout="wide",
 )
 
